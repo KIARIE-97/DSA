@@ -45,14 +45,11 @@ for(let i=0; i < Queue.count -1 ; i++) {
     Queue.queue[i] = Queue.queue[i+1]
 }
 //since we are yet to save remove the empty space
-Queue.queue[Queue.count -1] = undefined
-    Queue.count--
+Queue.count--;
+Queue.queue.length = Queue.count--;
+    
     console.log(Queue.queue);
-    // let output = [];
-	// 	for (let i = 0; i < Queue.count; i++) {
-	// 		output.enqueue(Queue.queue[i]);
-	// 	}
-	// 	console.log(output);
+    
     return removed;
 }
 // function dequeue() {
