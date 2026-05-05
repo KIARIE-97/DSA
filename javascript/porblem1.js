@@ -59,3 +59,54 @@
 // }    
 // console.log(palindrome_after_delete("abccbax"));
 
+/* 
+Given a string S and a maximum length K, shorten the string to fit within K characters without cutting off any words. 
+If a word would be split,it must be removed entirely along with any trailing spaces.
+
+function shorten (s, k) {
+    if(s.length == k) return s.trim();
+    let words = s.split(' ');
+    let result = [];
+    let currLenght = 0
+
+    for(let word of words){
+        let space = result.length > 0 ? 1 : 0;
+
+        if(currLenght + space +word.length <= k){
+            result.push(word)
+            // console.log('result', result)
+            currLenght += space + word.length;
+        }else {
+            break;
+        }
+    }
+    return result.join(' ');
+}
+console.log(shorten("Safaricom is the best for interns", 20));
+*/
+
+/**
+ * Given an array of 
+ integers, return the smallest positive integer (greater than 0) that does not occur in the array
+ */
+function spi(arr) {
+  const set = new Set(arr)
+
+  let i =1;
+  while(set.has(i)) {
+    i++
+  }
+  return i;
+}
+
+function transaction(arr){
+    let total = 0;
+
+    for(let num of arr) {
+        if(total+ num >= 0) {
+     total+= num
+        }
+    }
+    return total;
+
+}
