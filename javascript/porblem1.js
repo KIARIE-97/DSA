@@ -89,24 +89,41 @@ console.log(shorten("Safaricom is the best for interns", 20));
  * Given an array of 
  integers, return the smallest positive integer (greater than 0) that does not occur in the array
  */
-function spi(arr) {
-  const set = new Set(arr)
+// function spi(arr) {
+//   const set = new Set(arr)
 
-  let i =1;
-  while(set.has(i)) {
-    i++
-  }
-  return i;
+//   let i =1;
+//   while(set.has(i)) {
+//     i++
+//   }
+//   return i;
+// }
+
+// function transaction(arr){
+//     let total = 0;
+
+//     for(let num of arr) {
+//         if(total+ num >= 0) {
+//      total+= num
+//         }
+//     }
+//     return total;
+
+// }
+
+function addAge(age) {
+    age = age + 1
 }
 
-function transaction(arr){
-    let total = 0;
+let myAge = 10 // primitive
+addAge(myAge);
+console.log(myAge);
 
-    for(let num of arr) {
-        if(total+ num >= 0) {
-     total+= num
-        }
-    }
-    return total;
-
+//using object type
+function incrementAge(user) {
+    user.age = user.age +1
 }
+
+let me = {age: 10}
+incrementAge(me)
+console.log(me)
